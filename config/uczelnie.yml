@@ -1,0 +1,49 @@
+# UUID instytucji z rejestru POL-on (RAD-on API, /polon/institutions?city=Lublin)
+# Zweryfikowane 2026-12-21. Status i nazwa wg stanu rejestru na ten dzien.
+miasto: Lublin
+
+uczelnie:
+  - nazwa: Uniwersytet WSEI w Lublinie
+    uuid: f4dd5e8d-c071-4ec2-a048-faf9c2aae76d
+    typ: niepubliczna
+    rola: podmiot_badany
+
+  - nazwa: Uniwersytet Marii Curie-Sklodowskiej w Lublinie
+    uuid: a013df22-d5c5-4871-849c-69e8c6e7e912
+    typ: publiczna
+    rola: benchmark
+
+  - nazwa: Politechnika Lubelska
+    uuid: 337ae4a1-4e95-456f-bc53-d8d54b952a53
+    typ: publiczna
+    rola: benchmark
+
+  - nazwa: Katolicki Uniwersytet Lubelski Jana Pawla II
+    uuid: 9d3664e2-2c7a-448a-9fb2-278de61e6136
+    typ: koscielna
+    rola: benchmark
+
+  - nazwa: Uniwersytet Medyczny w Lublinie
+    uuid: 28f45cd0-ed86-4162-baf8-d0add700e59f
+    typ: publiczna
+    rola: benchmark
+
+  - nazwa: Uniwersytet Przyrodniczy w Lublinie
+    uuid: bc05e3e9-35c4-47a4-be34-d13dd35fd0bf
+    typ: publiczna
+    rola: benchmark
+
+  - nazwa: Wyzsza Szkola Przedsiebiorczosci i Administracji w Lublinie
+    uuid: a029c48a-4b25-4ee7-bae6-8296a405206b
+    typ: niepubliczna
+    rola: benchmark
+
+  - nazwa: Akademia Nauk Stosowanych Wincentego Pola w Lublinie
+    uuid: fb71b030-d0fe-4b46-bac3-ede82f662a7e
+    typ: niepubliczna
+    rola: benchmark
+
+  - nazwa: Akademia Nauk Spolecznych i Medycznych w Lublinie
+    uuid: a4b9d6e6-b8d6-4a7c-b151-5100375fcb7d
+    typ: niepubliczna
+    rola: benchmark
